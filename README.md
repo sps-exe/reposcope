@@ -162,6 +162,10 @@ configs/
 See [CONTRIBUTING.md](./CONTRIBUTING.md). Add a new collection, fix a chart,
 or ship a brand-new metric — PRs are welcome.
 
+## Where this comes from
+
+Reposcope is built on [OSS Insight](https://github.com/pingcap/ossinsight) by PingCAP and its contributors (Apache-2.0). The data pipeline, queries, charts and most pages are theirs. My additions are the Reposcope Score, the score badges, the live feed fallback, demo mode and the new name and look. See [NOTICE](./NOTICE).
+
 ## License
 
 Apache-2.0 — see [LICENSE](./LICENSE).

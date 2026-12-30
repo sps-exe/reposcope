@@ -1,0 +1,9 @@
+Reposcope
+Copyright 2026 Shaurya Pratap Singh (changes and additions)
+
+This project is a modified version of OSS Insight
+(https://github.com/pingcap/ossinsight), copyright PingCAP, Inc. and its
+contributors, licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Changes made here include the Reposcope name and look, the Reposcope Score,
+score badges, a live feed fallback and a demo mode that runs without a database.
